@@ -1,0 +1,337 @@
+degree,stream,skills,interest,marks,career
+MCA,CS,"Python,ML,SQL",Analytics,78,Data Scientist
+BTech,CSE,"Java,DSA",Development,72,Software Engineer
+BTech,CSE,"Python,ML,SQL",Analytics,85,Data Scientist
+MCA,CS,"Web,JavaScript,HTML",Development,70,Web Developer
+BTech,IT,"Networking,Security",Security,75,Cybersecurity Analyst
+BSc,CS,"Python,Statistics,R",Analytics,80,Data Analyst
+BTech,CSE,"Java,Spring,SQL",Development,68,Software Engineer
+MCA,CS,"Python,ML,DL",Analytics,90,AI/ML Engineer
+BTech,ECE,"Embedded,C,IoT",Hardware,65,Embedded Systems Engineer
+BSc,IT,"Web,PHP,MySQL",Development,60,Web Developer
+BTech,CSE,"Android,Java,Kotlin",Development,73,Mobile App Developer
+MCA,CS,"Flutter,Dart,Firebase",Development,76,Mobile App Developer
+BTech,CSE,"Cloud,AWS,DevOps",Infrastructure,82,Cloud Engineer
+BSc,CS,"UI/UX,Figma,Design",Design,71,UI/UX Designer
+BTech,IT,"Python,SQL,Tableau",Analytics,77,Data Analyst
+MCA,CS,"ML,NLP,Python",Analytics,88,AI/ML Engineer
+BTech,CSE,"Java,DSA,System Design",Development,83,Software Engineer
+BSc,IT,"Networking,CCNA,Linux",Infrastructure,69,Network Engineer
+BTech,CSE,"React,Node,JavaScript",Development,74,Web Developer
+MCA,CS,"Python,Django,REST",Development,72,Backend Developer
+BTech,CSE,"Security,Ethical Hacking",Security,79,Cybersecurity Analyst
+BSc,CS,"Data,R,Statistics",Analytics,81,Data Analyst
+BTech,IT,"Cloud,Azure,Docker",Infrastructure,76,Cloud Engineer
+MCA,CS,"Android,Java,Firebase",Development,70,Mobile App Developer
+BTech,CSE,"AI,ML,Python,TensorFlow",Analytics,92,AI/ML Engineer
+BSc,IT,"Web,CSS,JavaScript",Development,65,Web Developer
+BTech,ECE,"VLSI,C,Embedded",Hardware,68,Embedded Systems Engineer
+MCA,CS,"SQL,Oracle,DBA",Database,74,Database Administrator
+BTech,CSE,"React,TypeScript,Node",Development,77,Web Developer
+BSc,CS,"Python,ML,Pandas",Analytics,84,Data Scientist
+BTech,IT,"Penetration Testing,Security",Security,80,Cybersecurity Analyst
+MCA,CS,"Java,Microservices,Spring",Development,75,Backend Developer
+BTech,CSE,"iOS,Swift,Xcode",Development,71,Mobile App Developer
+BSc,IT,"Tableau,PowerBI,SQL",Analytics,73,Data Analyst
+BTech,CSE,"DevOps,Jenkins,Kubernetes",Infrastructure,78,Cloud Engineer
+MCA,CS,"Python,Flask,API",Development,69,Backend Developer
+BTech,ECE,"Signal,MATLAB,DSP",Hardware,66,Embedded Systems Engineer
+BSc,CS,"Figma,Adobe XD,UI",Design,72,UI/UX Designer
+BTech,CSE,"ML,Python,Scikit",Analytics,86,Data Scientist
+MCA,CS,"SQL,MongoDB,NoSQL",Database,70,Database Administrator
+BTech,IT,"Web,Angular,TypeScript",Development,74,Web Developer
+BSc,IT,"Cloud,GCP,Terraform",Infrastructure,75,Cloud Engineer
+BTech,CSE,"NLP,Transformers,Python",Analytics,91,AI/ML Engineer
+MCA,CS,"Security,Cryptography",Security,82,Cybersecurity Analyst
+BTech,CSE,"Java,Android,Kotlin",Development,72,Mobile App Developer
+BSc,CS,"Python,Data,SQL",Analytics,79,Data Analyst
+BTech,IT,"UX,Research,Figma",Design,70,UI/UX Designer
+MCA,CS,"Flutter,Firebase,REST",Development,74,Mobile App Developer
+BTech,CSE,"C++,Competitive,DSA",Development,81,Software Engineer
+BSc,IT,"Python,ML,Analytics",Analytics,83,Data Scientist
+BTech,ECE,"Arduino,Raspberry Pi,IoT",Hardware,67,Embedded Systems Engineer
+MCA,CS,"Node,Express,MongoDB",Development,71,Backend Developer
+BTech,CSE,"AWS,Lambda,Serverless",Infrastructure,80,Cloud Engineer
+BSc,CS,"SQL,PLSQL,Oracle",Database,68,Database Administrator
+BTech,IT,"Java,Spring,Hibernate",Development,73,Software Engineer
+MCA,CS,"Python,CV,TensorFlow",Analytics,89,AI/ML Engineer
+BTech,CSE,"React Native,JavaScript",Development,75,Mobile App Developer
+BSc,IT,"Wireshark,Networking,Linux",Infrastructure,71,Network Engineer
+BTech,CSE,"UI,Wireframe,Prototyping",Design,69,UI/UX Designer
+MCA,CS,"Python,BigData,Spark",Analytics,85,Data Scientist
+BTech,ECE,"PCB,Circuit,Embedded",Hardware,64,Embedded Systems Engineer
+BSc,CS,"Django,Python,REST",Development,70,Backend Developer
+BTech,IT,"Security,SOC,Splunk",Security,77,Cybersecurity Analyst
+MCA,CS,"Kotlin,Android,MVVM",Development,73,Mobile App Developer
+BTech,CSE,"ML,Recommendation,Python",Analytics,87,AI/ML Engineer
+BSc,IT,"PowerBI,Excel,Analytics",Analytics,76,Data Analyst
+BTech,CSE,"Java,Kafka,Microservices",Development,79,Backend Developer
+MCA,CS,"AWS,CI/CD,Docker",Infrastructure,81,Cloud Engineer
+BTech,ECE,"Verilog,FPGA,VLSI",Hardware,66,Embedded Systems Engineer
+BSc,CS,"Figma,CSS,UX Research",Design,73,UI/UX Designer
+BTech,IT,"SQL,ETL,Data Warehouse",Analytics,74,Data Analyst
+MCA,CS,"Python,RL,Deep Learning",Analytics,93,AI/ML Engineer
+BTech,CSE,"PHP,Laravel,MySQL",Development,67,Web Developer
+BSc,IT,"MongoDB,Redis,Cassandra",Database,69,Database Administrator
+BTech,CSE,"Android,Flutter,Dart",Development,76,Mobile App Developer
+MCA,CS,"GCP,Kubernetes,Helm",Infrastructure,79,Cloud Engineer
+BTech,ECE,"C,RTOS,Microcontroller",Hardware,65,Embedded Systems Engineer
+BSc,CS,"Python,Scraping,Selenium",Development,68,Backend Developer
+BTech,IT,"Nmap,Burp Suite,Security",Security,78,Cybersecurity Analyst
+MCA,CS,"R,SAS,Statistics",Analytics,82,Data Scientist
+BTech,CSE,"Vue,JavaScript,REST",Development,71,Web Developer
+BSc,IT,"Linux,Shell,DevOps",Infrastructure,72,Network Engineer
+BTech,CSE,"Swift,iOS,CoreData",Development,74,Mobile App Developer
+MCA,CS,"SQL,Redshift,Analytics",Analytics,80,Data Analyst
+BTech,ECE,"ARM,C++,Embedded",Hardware,67,Embedded Systems Engineer
+BSc,CS,"Python,Django,Celery",Development,70,Backend Developer
+BTech,IT,"ML,Python,Feature Engineering",Analytics,84,Data Scientist
+MCA,CS,"Azure,AKS,Terraform",Infrastructure,77,Cloud Engineer
+BTech,CSE,"Security,Forensics,SIEM",Security,79,Cybersecurity Analyst
+BSc,IT,"XD,Sketch,Prototyping",Design,71,UI/UX Designer
+BTech,CSE,"Java,REST,Spring Boot",Development,75,Software Engineer
+MCA,CS,"Pandas,NumPy,ML",Analytics,86,AI/ML Engineer
+BTech,ECE,"MATLAB,Signal,Embedded",Hardware,63,Embedded Systems Engineer
+BSc,CS,"PostgreSQL,DBA,Tuning",Database,70,Database Administrator
+BTech,IT,"React,Redux,Frontend",Development,73,Web Developer
+MCA,CS,"Python,NLP,BERT",Analytics,90,AI/ML Engineer
+BTech,CSE,"Kotlin,Jetpack,Android",Development,74,Mobile App Developer
+BSc,IT,"AWS,S3,CloudFormation",Infrastructure,76,Cloud Engineer
+BTech,CSE,"Python,Stats,Regression",Analytics,81,Data Scientist
+MCA,CS,"Node,GraphQL,REST",Development,72,Backend Developer
+BTech,ECE,"CAN,LIN,Automotive",Hardware,66,Embedded Systems Engineer
+BSc,CS,"Security,OWASP,Pen Testing",Security,77,Cybersecurity Analyst
+BTech,IT,"Figma,Usability,UX",Design,70,UI/UX Designer
+MCA,CS,"Spark,Hadoop,BigData",Analytics,83,Data Scientist
+BTech,CSE,"DevSecOps,Docker,Pipeline",Infrastructure,79,Cloud Engineer
+BSc,IT,"Java,Maven,JUnit",Development,68,Software Engineer
+BTech,CSE,"DL,CNN,Image Processing",Analytics,91,AI/ML Engineer
+MCA,CS,"MySQL,PL/SQL,DBA",Database,71,Database Administrator
+BTech,ECE,"STM32,HAL,Firmware",Hardware,65,Embedded Systems Engineer
+BSc,CS,"Flask,Python,API",Development,69,Backend Developer
+BTech,IT,"Networking,Firewall,VPN",Infrastructure,73,Network Engineer
+MCA,CS,"React,Next.js,TypeScript",Development,75,Web Developer
+BTech,CSE,"Python,XGBoost,ML",Analytics,85,Data Scientist
+BSc,IT,"Security,IDS,IPS",Security,76,Cybersecurity Analyst
+BTech,CSE,"Android,RxJava,Retrofit",Development,72,Mobile App Developer
+MCA,CS,"Azure,Function,Serverless",Infrastructure,78,Cloud Engineer
+BTech,ECE,"PLC,SCADA,Automation",Hardware,64,Embedded Systems Engineer
+BSc,CS,"CSS,HTML,Tailwind",Development,67,Web Developer
+BTech,IT,"Python,Keras,ML",Analytics,83,AI/ML Engineer
+MCA,CS,"Oracle,MySQL,Replication",Database,70,Database Administrator
+BTech,CSE,"UX,Research,Accessibility",Design,71,UI/UX Designer
+BSc,IT,"Python,API,FastAPI",Development,69,Backend Developer
+BTech,CSE,"Pen Testing,Kali,Metasploit",Security,80,Cybersecurity Analyst
+MCA,CS,"ML,Pipeline,MLflow",Analytics,87,Data Scientist
+BTech,ECE,"Drone,ROS,Embedded",Hardware,66,Embedded Systems Engineer
+BSc,CS,"GCP,BigQuery,DataFlow",Infrastructure,75,Cloud Engineer
+BTech,IT,"Java,Gradle,Android",Development,73,Mobile App Developer
+MCA,CS,"Python,Streamlit,Dashboard",Analytics,79,Data Analyst
+BTech,CSE,"Rust,Systems,Low Level",Development,76,Software Engineer
+BSc,IT,"SQL,Talend,ETL",Analytics,72,Data Analyst
+BTech,ECE,"Medical,FPGA,Signal",Hardware,65,Embedded Systems Engineer
+MCA,CS,"React,Firebase,PWA",Development,74,Web Developer
+BTech,CSE,"GAN,VAE,Deep Learning",Analytics,92,AI/ML Engineer
+BSc,CS,"Incident,SOC,Cybersecurity",Security,78,Cybersecurity Analyst
+BTech,IT,"Postgres,Redis,Caching",Database,70,Database Administrator
+MCA,CS,"Figma,Mobile,UX",Design,72,UI/UX Designer
+BTech,CSE,"Python,Dask,Analytics",Analytics,82,Data Scientist
+BSc,IT,"AWS,Serverless,Lambda",Infrastructure,77,Cloud Engineer
+BTech,ECE,"Bluetooth,Zigbee,IoT",Hardware,66,Embedded Systems Engineer
+MCA,CS,"Express,MongoDB,Node",Development,71,Backend Developer
+BTech,CSE,"ML,Forecasting,Time Series",Analytics,86,Data Scientist
+BSc,CS,"DSA,C++,Algorithms",Development,79,Software Engineer
+BTech,IT,"Splunk,SIEM,Monitoring",Security,76,Cybersecurity Analyst
+MCA,CS,"iOS,Swift,SwiftUI",Development,73,Mobile App Developer
+BTech,CSE,"Terraform,Ansible,IaC",Infrastructure,80,Cloud Engineer
+BSc,IT,"MySQL,Backup,DBA",Database,68,Database Administrator
+BTech,ECE,"Robotics,C++,ROS",Hardware,67,Embedded Systems Engineer
+MCA,CS,"Python,Visualization,Seaborn",Analytics,81,Data Analyst
+BTech,CSE,"Java,Concurrency,JVM",Development,77,Software Engineer
+BSc,CS,"CSS,Animation,Frontend",Development,70,Web Developer
+BTech,IT,"ML,SVM,Classification",Analytics,84,AI/ML Engineer
+MCA,CS,"Kubernetes,Helm,Ops",Infrastructure,79,Cloud Engineer
+BTech,CSE,"Android,Testing,Espresso",Development,71,Mobile App Developer
+BSc,IT,"Compliance,Risk,Security",Security,75,Cybersecurity Analyst
+BTech,ECE,"RF,Antenna,Communication",Hardware,64,Embedded Systems Engineer
+MCA,CS,"SQL,Snowflake,DataLake",Analytics,83,Data Scientist
+BTech,CSE,"Python,Airflow,ETL",Analytics,85,Data Analyst
+BSc,CS,"UI,Accessibility,WCAG",Design,70,UI/UX Designer
+BTech,IT,"Go,Backend,REST",Development,74,Backend Developer
+MCA,CS,"ML,Graph,Neo4j",Analytics,88,AI/ML Engineer
+BTech,ECE,"ASIC,Chip,Design",Hardware,65,Embedded Systems Engineer
+BSc,IT,"Linux,Networking,Admin",Infrastructure,72,Network Engineer
+BTech,CSE,"Python,Recommender,CF",Analytics,84,Data Scientist
+MCA,CS,"Android,CameraX,Jetpack",Development,72,Mobile App Developer
+BTech,IT,"Vue,Nuxt,Frontend",Development,73,Web Developer
+BSc,CS,"MySQL,DBA,Performance",Database,69,Database Administrator
+BTech,CSE,"DevOps,GitOps,ArgoCD",Infrastructure,78,Cloud Engineer
+MCA,CS,"Python,LLM,Prompt Eng",Analytics,94,AI/ML Engineer
+BTech,ECE,"Power,Battery,Embedded",Hardware,63,Embedded Systems Engineer
+BSc,IT,"Python,Dashboards,Analytics",Analytics,77,Data Analyst
+BTech,CSE,"Security,Zero Trust,IAM",Security,81,Cybersecurity Analyst
+MCA,CS,"Swift,ARKit,iOS",Development,74,Mobile App Developer
+BTech,IT,"Python,Sklearn,Prediction",Analytics,85,Data Scientist
+BSc,CS,"Bootstrap,Web,jQuery",Development,66,Web Developer
+BTech,CSE,"GraphQL,Node,API",Development,72,Backend Developer
+MCA,CS,"AWS,ML Pipeline,SageMaker",Analytics,89,AI/ML Engineer
+BTech,ECE,"UART,SPI,Microcontroller",Hardware,66,Embedded Systems Engineer
+BSc,IT,"Docker,CI/CD,DevOps",Infrastructure,76,Cloud Engineer
+BTech,CSE,"Python,NLP,Text Mining",Analytics,87,Data Scientist
+MCA,CS,"UX,Wireframe,Sprint",Design,71,UI/UX Designer
+BTech,IT,"SQL,MongoDB,CRUD",Database,68,Database Administrator
+BSc,CS,"Java,DSA,OOP",Development,75,Software Engineer
+BTech,CSE,"Reinforcement,Python,RL",Analytics,90,AI/ML Engineer
+MCA,CS,"Android,Kotlin,Compose",Development,75,Mobile App Developer
+BTech,ECE,"Thermal,Sensor,Embedded",Hardware,64,Embedded Systems Engineer
+BSc,IT,"DNS,DHCP,Networking",Infrastructure,71,Network Engineer
+BTech,CSE,"React,Hooks,Context",Development,73,Web Developer
+MCA,CS,"Python,Regression,Stats",Analytics,82,Data Analyst
+BTech,IT,"Security,GDPR,Compliance",Security,77,Cybersecurity Analyst
+BSc,CS,"Python,FastAPI,Microservices",Development,71,Backend Developer
+BTech,CSE,"Spark,Hive,BigData",Analytics,86,Data Scientist
+MCA,CS,"GCP,ML,VertexAI",Analytics,91,AI/ML Engineer
+BTech,ECE,"Vision,Camera,Embedded",Hardware,65,Embedded Systems Engineer
+BSc,IT,"Angular,TypeScript,Material",Development,72,Web Developer
+BTech,CSE,"MySQL,Sharding,Scale",Database,70,Database Administrator
+MCA,CS,"iOS,Objective-C,Swift",Development,72,Mobile App Developer
+BTech,IT,"Azure,AD,Security",Security,78,Cybersecurity Analyst
+BSc,CS,"Python,Clustering,KMeans",Analytics,83,Data Scientist
+BTech,CSE,"Node,Socket,RealTime",Development,74,Backend Developer
+MCA,CS,"Terraform,Cloud,Multi",Infrastructure,80,Cloud Engineer
+BTech,ECE,"Edge,TinyML,Embedded",Hardware,66,Embedded Systems Engineer
+BSc,IT,"Python,Stats,Hypothesis",Analytics,79,Data Analyst
+BTech,CSE,"Android,Maps,Location",Development,71,Mobile App Developer
+MCA,CS,"Python,LSTM,Forecasting",Analytics,88,AI/ML Engineer
+BTech,IT,"UX,Mobile,Usability",Design,70,UI/UX Designer
+BSc,CS,"Postgres,Indexing,Query",Database,69,Database Administrator
+BTech,CSE,"Java,Clean Code,SOLID",Development,76,Software Engineer
+MCA,CS,"Python,Feature,Selection",Analytics,84,Data Scientist
+BTech,ECE,"NFC,BLE,Wireless",Hardware,65,Embedded Systems Engineer
+BSc,IT,"Nginx,Apache,Server",Infrastructure,72,Network Engineer
+BTech,CSE,"ML,Explainability,SHAP",Analytics,86,AI/ML Engineer
+MCA,CS,"React,Redux,SPA",Development,74,Web Developer
+BTech,IT,"Kotlin,Android,ROOM",Development,72,Mobile App Developer
+BSc,CS,"Security,WAF,Firewall",Security,76,Cybersecurity Analyst
+BTech,CSE,"SQL,OLAP,BI Tools",Analytics,78,Data Analyst
+MCA,CS,"Python,Model,Deployment",Analytics,87,AI/ML Engineer
+BTech,ECE,"GPS,Tracking,Embedded",Hardware,64,Embedded Systems Engineer
+BSc,IT,"AWS,EMR,BigData",Infrastructure,75,Cloud Engineer
+BTech,CSE,"Python,Probability,Bayes",Analytics,83,Data Scientist
+MCA,CS,"Java,Akka,Actor",Development,71,Backend Developer
+BTech,IT,"OSINT,Recon,Security",Security,77,Cybersecurity Analyst
+BSc,CS,"Figma,Brand,Design",Design,70,UI/UX Designer
+BTech,CSE,"MongoDB,Elastic,Search",Database,69,Database Administrator
+MCA,CS,"React Native,Expo,Mobile",Development,74,Mobile App Developer
+BTech,ECE,"Video,Codec,Processing",Hardware,65,Embedded Systems Engineer
+BSc,IT,"Python,Classification,ML",Analytics,81,Data Scientist
+BTech,CSE,"CI/CD,GitLab,Pipeline",Infrastructure,77,Cloud Engineer
+MCA,CS,"Pandas,EDA,Analysis",Analytics,80,Data Analyst
+BTech,IT,"Java,REST,Backend",Development,73,Software Engineer
+BSc,CS,"HTML,CSS,Responsive",Development,67,Web Developer
+BTech,CSE,"DL,Object Detection,YOLO",Analytics,92,AI/ML Engineer
+MCA,CS,"Redis,Kafka,Cache",Database,71,Database Administrator
+BTech,ECE,"Zigbee,Mesh,IoT",Hardware,64,Embedded Systems Engineer
+BSc,IT,"Docker,Swarm,Container",Infrastructure,73,Cloud Engineer
+BTech,CSE,"Swift,Combine,iOS",Development,73,Mobile App Developer
+MCA,CS,"Python,Sentiment,NLP",Analytics,87,Data Scientist
+BTech,IT,"PCI DSS,Audit,Security",Security,79,Cybersecurity Analyst
+BSc,CS,"UX,Heuristics,Testing",Design,71,UI/UX Designer
+BTech,CSE,"Python,API,Integration",Development,71,Backend Developer
+MCA,CS,"Vertex,AutoML,GCP",Analytics,90,AI/ML Engineer
+BTech,ECE,"Wearable,Health,Embedded",Hardware,65,Embedded Systems Engineer
+BSc,IT,"SQL,Normalization,ERD",Database,68,Database Administrator
+BTech,CSE,"Java,Android,ViewBinding",Development,72,Mobile App Developer
+MCA,CS,"Ansible,Puppet,Config",Infrastructure,78,Cloud Engineer
+BTech,IT,"Python,Logistic,ML",Analytics,82,Data Scientist
+BSc,CS,"Cybersecurity,CTF,Hacking",Security,78,Cybersecurity Analyst
+BTech,CSE,"React,PWA,Service Worker",Development,74,Web Developer
+MCA,CS,"Python,Dashboard,Plotly",Analytics,81,Data Analyst
+BTech,ECE,"Industrial,CAN,Control",Hardware,63,Embedded Systems Engineer
+BSc,IT,"Linux,Bash,Automation",Infrastructure,71,Network Engineer
+BTech,CSE,"ML,Hyperparameter,Tuning",Analytics,85,AI/ML Engineer
+MCA,CS,"Node,TypeScript,NestJS",Development,73,Backend Developer
+BCA,CS,"Python,SQL,Excel",Analytics,74,Data Analyst
+BCA,IT,"HTML,CSS,JavaScript",Development,68,Web Developer
+BCA,Computer Applications,"Java,OOP,DSA",Development,72,Software Engineer
+BCA,Cybersecurity,"Networking,Security,Linux",Security,75,Cybersecurity Analyst
+BCA,Data Science,"Python,Pandas,Visualization",Analytics,78,Data Analyst
+BCA,AI and DS,"Python,ML,Scikit",Analytics,82,Data Scientist
+BCA,Cloud Computing,"AWS,Linux,Docker",Infrastructure,76,Cloud Engineer
+BCA,Web Development,"React,Node,REST",Development,73,Web Developer
+BCA,Mobile Development,"Flutter,Dart,Firebase",Development,74,Mobile App Developer
+BCA,Database Systems,"SQL,MySQL,Backup",Database,69,Database Administrator
+BSc,Data Science,"Python,Statistics,Machine Learning",Analytics,84,Data Scientist
+BSc,Mathematics,"R,Statistics,Regression",Analytics,80,Data Analyst
+BSc,Physics,"MATLAB,Signal,Python",Hardware,70,Embedded Systems Engineer
+BSc,Electronics,"Embedded C,Microcontrollers,IoT",Hardware,67,Embedded Systems Engineer
+BSc,Computer Science,"Java,Algorithms,OOP",Development,76,Software Engineer
+BSc,Cybersecurity,"OWASP,Pen Testing,SIEM",Security,78,Cybersecurity Analyst
+BSc,AI and DS,"Python,Deep Learning,TensorFlow",Analytics,87,AI/ML Engineer
+BSc,Cloud Computing,"Azure,Docker,Kubernetes",Infrastructure,77,Cloud Engineer
+BSc,Design,"Figma,User Research,Prototyping",Design,72,UI/UX Designer
+BSc,Information Systems,"SQL,Power BI,ETL",Analytics,75,Data Analyst
+BCom,Computer Applications,"Excel,SQL,Power BI",Analytics,72,Data Analyst
+BCom,Information Systems,"SQL,ERP,Database",Database,68,Database Administrator
+BCom,Business Analytics,"Python,Analytics,Dashboard",Analytics,77,Data Analyst
+BCom,E-Commerce,"HTML,CSS,Digital Marketing",Development,66,Web Developer
+BCom,Finance Analytics,"Excel,Statistics,Tableau",Analytics,74,Data Analyst
+BBA,Business Analytics,"Power BI,Excel,SQL",Analytics,73,Data Analyst
+BBA,Digital Business,"Figma,Research,Product",Design,70,UI/UX Designer
+BBA,Information Systems,"SQL,CRM,Reporting",Database,68,Database Administrator
+BBA,Operations Analytics,"Python,Forecasting,Excel",Analytics,76,Data Analyst
+BA,Economics,"Statistics,R,Visualization",Analytics,75,Data Analyst
+BA,Design,"Figma,UX Research,Wireframe",Design,71,UI/UX Designer
+BA,Statistics,"Python,Probability,Regression",Analytics,81,Data Scientist
+Diploma,Computer Engineering,"C,C++,Linux",Development,67,Software Engineer
+Diploma,Information Technology,"HTML,CSS,PHP",Development,65,Web Developer
+Diploma,Electronics,"Embedded C,PCB,IoT",Hardware,64,Embedded Systems Engineer
+Diploma,Networking,"Networking,CCNA,Firewall",Infrastructure,70,Network Engineer
+Diploma,Cloud Computing,"Linux,AWS,Docker",Infrastructure,72,Cloud Engineer
+Diploma,Cybersecurity,"Kali,Nmap,Security",Security,73,Cybersecurity Analyst
+BTech,AI and DS,"Python,ML,Deep Learning",Analytics,89,AI/ML Engineer
+BTech,Data Science,"Python,SQL,Statistics",Analytics,86,Data Scientist
+BTech,Cybersecurity,"Security,Forensics,SIEM",Security,81,Cybersecurity Analyst
+BTech,EEE,"PLC,SCADA,Automation",Hardware,66,Embedded Systems Engineer
+BTech,Mechanical,"Python,Simulation,Robotics",Hardware,68,Embedded Systems Engineer
+BTech,Civil,"Python,Data Visualization,Analytics",Analytics,71,Data Analyst
+BTech,AIML,"TensorFlow,PyTorch,MLOps",Analytics,90,AI/ML Engineer
+BTech,Cloud Computing,"AWS,Terraform,Kubernetes",Infrastructure,82,Cloud Engineer
+BTech,Software Engineering,"Java,Spring Boot,Microservices",Development,79,Software Engineer
+BTech,Information Security,"OWASP,Pen Testing,Cryptography",Security,80,Cybersecurity Analyst
+BE,CSE,"Java,DSA,System Design",Development,80,Software Engineer
+BE,IT,"React,Node,TypeScript",Development,76,Web Developer
+BE,ECE,"VLSI,Verilog,FPGA",Hardware,67,Embedded Systems Engineer
+BE,AI and DS,"Python,ML,NLP",Analytics,87,Data Scientist
+BE,Cybersecurity,"Security,SOC,Splunk",Security,79,Cybersecurity Analyst
+BE,Cloud Computing,"GCP,Docker,DevOps",Infrastructure,78,Cloud Engineer
+MTech,CSE,"Distributed Systems,Java,Kafka",Development,83,Backend Developer
+MTech,AI and DS,"Python,Research,Deep Learning",Analytics,92,AI/ML Engineer
+MTech,Data Science,"Python,Spark,BigData",Analytics,88,Data Scientist
+MTech,Cybersecurity,"Threat Modeling,SIEM,Forensics",Security,84,Cybersecurity Analyst
+MTech,Embedded Systems,"RTOS,C++,Microcontrollers",Hardware,75,Embedded Systems Engineer
+MTech,Cloud Computing,"Kubernetes,Terraform,DevOps",Infrastructure,85,Cloud Engineer
+MSc,Computer Science,"Python,Django,REST",Development,76,Backend Developer
+MSc,Data Science,"Python,Machine Learning,Statistics",Analytics,88,Data Scientist
+MSc,AI and DS,"PyTorch,NLP,Transformers",Analytics,91,AI/ML Engineer
+MSc,Statistics,"R,SAS,Hypothesis",Analytics,82,Data Analyst
+MSc,Cybersecurity,"Risk,Compliance,Security",Security,78,Cybersecurity Analyst
+MSc,Information Technology,"SQL,MongoDB,NoSQL",Database,72,Database Administrator
+MCA,AI and DS,"Python,MLflow,Model Deployment",Analytics,88,AI/ML Engineer
+MCA,Data Science,"Python,Airflow,ETL",Analytics,84,Data Scientist
+MCA,Cybersecurity,"Security,IAM,Zero Trust",Security,80,Cybersecurity Analyst
+MCA,Cloud Computing,"Azure,AKS,Terraform",Infrastructure,81,Cloud Engineer
+MCA,Software Engineering,"Node,NestJS,Microservices",Development,77,Backend Developer
+MCA,Web Development,"React,Next.js,Tailwind",Development,75,Web Developer
+MCA,Mobile Development,"Android,Kotlin,Compose",Development,74,Mobile App Developer
+MCA,Database Systems,"PostgreSQL,Indexing,Tuning",Database,73,Database Administrator
+PGDCA,Computer Applications,"Java,SQL,Web",Development,70,Software Engineer
+PGDCA,Data Analytics,"Excel,SQL,Tableau",Analytics,74,Data Analyst
+PGDCA,Cybersecurity,"Networking,Security,Firewall",Security,76,Cybersecurity Analyst
+PGDCA,Cloud Computing,"AWS,DevOps,Linux",Infrastructure,77,Cloud Engineer
+PGDCA,Web Development,"HTML,CSS,React",Development,71,Web Developer
+BTech,Software Engineering,"Git,Java,DSA",Development,78,Software Engineer
+BCA,Web Development,"Node.js,REST APIs,MongoDB",Development,72,Backend Developer
+MCA,Software Engineering,"Git,Node.js,Microservices",Development,76,Backend Developer
+BTech,CSE,"React,REST APIs,Git",Development,74,Web Developer
+MTech,Cloud Computing,"Git,Kubernetes,CI/CD",Infrastructure,82,Cloud Engineer
