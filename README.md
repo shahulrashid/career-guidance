@@ -1,6 +1,5 @@
 # CareerAI
-
-AI-Based Career Guidance System built with Flutter and Flask.
+CareerAI is an AI-powered career guidance system built with Flutter and Flask that helps users discover suitable career paths through machine learning, personalized recommendations, an AI chatbot, resume building, and structured career roadmaps.
 
 ## Project Parts
 
