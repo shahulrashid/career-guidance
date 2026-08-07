@@ -87,8 +87,9 @@ You can host `build/web` on Netlify, Vercel, Firebase Hosting, GitHub Pages, or 
 ### Resume Builder
 <img src="1.8.png" width="250"/>
 
-### AI Career Chatbot
+
 <img src="1.9.png" width="250"/>
+### AI Career Chatbot
 <img src="1.99.png" width="250"/>
 
 For production, do not keep the Flutter API URL as `127.0.0.1`. Always pass your deployed backend URL using `--dart-define=API_BASE_URL=...`.
